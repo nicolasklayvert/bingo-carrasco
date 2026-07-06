@@ -15,6 +15,12 @@ class Jogo {
 
     while (!vencedor) {
       const numero = this.globo.sortear()
+
+      if (numero === null) {
+        console.log('Todos os números foram sorteados. Ninguém ganhou.')
+        return
+      }
+
       console.log(`Número sorteado: ${numero}`)
 
       for (const cartela of this.cartelas) {
@@ -23,6 +29,7 @@ class Jogo {
 
         if (cartela.verificarBingo()) {
           vencedor = cartela
+          break
         }
       }
     }
