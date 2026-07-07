@@ -1,4 +1,5 @@
-import { Globo, Cartela } from '../mocks/mocks.js'
+import { Globo } from './globo.js'
+import { Cartela } from './cartela.js'
 
 class Jogo {
   constructor() {
@@ -11,9 +12,7 @@ class Jogo {
   }
 
   iniciar() {
-    let vencedor = null
-
-    while (!vencedor) {
+    while (true) {
       const numero = this.globo.sortear()
 
       if (numero === null) {
@@ -28,13 +27,11 @@ class Jogo {
         cartela.exibir()
 
         if (cartela.verificarBingo()) {
-          vencedor = cartela
-          break
+          console.log(`Bingo! Vencedor: ${cartela.nome}`)
+          return
         }
       }
     }
-
-    console.log(`Bingo! Vencedor: ${vencedor.nome}`)
   }
 }
 
