@@ -15,10 +15,10 @@ console.log('✓ Módulos importados com sucesso')
 
 console.log('\n--- Testando Globo ---')
 const globo = new Globo()
-assert(globo.numeros.length === 75, 'O globo deveria ter 75 números')
+assert(globo.numeros.length === 20, 'O globo deveria ter 20 números')
 const num1 = globo.sortear()
 assert(typeof num1 === 'number', 'O sorteio deveria retornar um número')
-assert(globo.obterRestantes() === 74, 'O número restante deveria diminuir após o sorteio')
+assert(globo.obterRestantes() === 19, 'O número restante deveria diminuir após o sorteio')
 
 console.log('\n--- Testando Cartela ---')
 const cartela = new Cartela('Teste Jogador')
