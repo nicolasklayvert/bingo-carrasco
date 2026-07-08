@@ -1,10 +1,10 @@
 /**
- * Classe Globo - Responsável por sortear números do bingo (1-75)
+ * Classe Globo - Responsável por sortear números do bingo (1-20)
  * Modelo (Model) da aplicação
  */
 export class Globo {
   constructor() {
-    this.numeros = Array.from({ length: 75 }, (_, i) => i + 1)
+    this.numeros = Array.from({ length: 20 }, (_, i) => i + 1)
     this.sorteados = []
   }
 
